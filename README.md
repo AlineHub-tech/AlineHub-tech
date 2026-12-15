@@ -30,9 +30,6 @@
 
 <div align="center">
 
-<a href="https://user-badge.committers.top/rwanda_public/AlineHub-tech">
-<img src="https://user-badge.committers.top/rwanda_public/AlineHub-tech.svg" alt="Rwanda Committers Ranking"/>
-</a>
 <br/><br/>
 
 <img src="https://github-profile-trophy.vercel.app/?username=AlineHub-tech&theme=algolia&no-frame=true&no-bg=true&row=1&column=6" width="100%"/>
